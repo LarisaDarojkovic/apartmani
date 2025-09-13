@@ -1,0 +1,53 @@
+@import url("https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500&family=Inter:wght@400;500&display=swap");
+
+.text {
+
+    max-width: 1100px;         
+    margin: 32px auto 48px;    
+    padding: 0 24px;           
+
+    display: flex;
+    flex-wrap: wrap;           
+    justify-content: space-between; 
+    align-items: center;       
+    gap: 24px;                
+}
+
+.naslov {
+    flex: 1 1 100%;            
+    margin: 8px 0 8px;         
+    font-size: 40px;
+    font-family: "Brush Script MT", cursive;
+    font-style: italic;
+    font-weight: 400;
+    text-align: center;        
+}
+
+.kuca,
+.plaza,
+.kucanora,
+.bazen{
+    width: 420px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 20%;        
+}
+
+.tekst {
+    flex: 1 1 100%;            
+    max-width: 800px;
+    margin: 8px auto 0;        
+    font-size: 20px;
+    line-height: 1.75;
+    font-family: "Smythe", cursive; 
+    font-style: normal;
+    font-weight: 400;
+    text-align: justify;
+}
+
+@media (max-width: 900px) {
+    .kuca, .plaza {
+        width: 100%;
+        height: auto;          
+    }
+}
